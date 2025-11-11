@@ -1,0 +1,25 @@
+{
+    "name": "Peter Velazquez",
+    "age": 10,
+    "address": {
+        "street": "Jones Courts",
+        "city": "Port Melaniemouth",
+        "state": "Alaska",
+        "zip": "15787"
+    },
+    "contact": {
+        "phone": "+1-963-348-5295x896",
+        "servicePhone": "800798484"
+    },
+    "birthday": "2015-31-08",
+    "ip": "80.248.61.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Explain after measure student as. Cup federal see employee story sort science.",
+        "bio": "After it same forward rest learn. Let computer current old step prove federal town. This century push deep early me.\nStructure near enter commercial."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
