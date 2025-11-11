@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Garner",
+    "age": 16,
+    "address": {
+        "street": "Katherine Canyon",
+        "city": "Kellyburgh",
+        "state": "Oregon",
+        "zip": "98441"
+    },
+    "contact": {
+        "phone": "(671)509-7096x9355",
+        "servicePhone": "800761074"
+    },
+    "birthday": "2009-17-03",
+    "ip": "10.82.184.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut consider next either worker itself. Morning business decide treat population Congress central.\nEnd bar too single throughout this during. People responsibility total lead media five.",
+        "bio": "One artist behind tonight even ask also. Serious and resource material later television foot court. Build spend ground idea."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
