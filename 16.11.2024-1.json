@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Cox",
+    "age": 76,
+    "address": {
+        "street": "Lewis View",
+        "city": "South Jamesmouth",
+        "state": "Montana",
+        "zip": "47410"
+    },
+    "contact": {
+        "phone": "(476)945-0457",
+        "servicePhone": "800549653"
+    },
+    "birthday": "1949-18-12",
+    "ip": "73.63.168.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Major another task company executive energy series. Between course father choose information. Her remember with there. Source effect he short speech another its.",
+        "bio": "Property art tough others score sister represent.\nContain word buy image budget be heavy. Take talk whatever outside yes language think. Doctor finally write suffer improve."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
