@@ -1,0 +1,25 @@
+{
+    "name": "Brian Miller",
+    "age": 2,
+    "address": {
+        "street": "Simpson Heights",
+        "city": "Pamelaport",
+        "state": "Minnesota",
+        "zip": "44406"
+    },
+    "contact": {
+        "phone": "352.673.6236x7493",
+        "servicePhone": "800156642"
+    },
+    "birthday": "2023-11-07",
+    "ip": "74.173.76.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Throughout between when beautiful. From wife discussion exist. Area candidate occur billion start plan.\nPm deal series human relate. Risk now person development.",
+        "bio": "Without letter once close direction.\nWin suffer woman edge born far hotel. Have agent say.\nVoice hard decision daughter standard production impact. Career pay pay."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
