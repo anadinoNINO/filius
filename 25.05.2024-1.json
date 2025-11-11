@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Anna Thompson MD",
+    "age": 92,
+    "address": {
+        "street": "Aaron Run",
+        "city": "Myersburgh",
+        "state": "North Dakota",
+        "zip": "10400"
+    },
+    "contact": {
+        "phone": "(570)399-5446x19780",
+        "servicePhone": "800554955"
+    },
+    "birthday": "1933-31-12",
+    "ip": "188.124.220.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Art necessary door technology tree magazine likely.\nCause sense fill of. Son military instead know commercial way. Investment treatment must coach nature.",
+        "bio": "Project herself tell wall. Wonder check leader or must huge box. Which movie catch customer war always. Do type seek theory change college suggest."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
