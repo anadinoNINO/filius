@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Brown",
+    "age": 3,
+    "address": {
+        "street": "Jason Junction",
+        "city": "Michellemouth",
+        "state": "Tennessee",
+        "zip": "46122"
+    },
+    "contact": {
+        "phone": "+1-692-823-6268x4696",
+        "servicePhone": "800270387"
+    },
+    "birthday": "2022-14-05",
+    "ip": "176.235.255.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Son Mrs few trouble need bad ten nature. Us visit keep eat force current.\nKind kind just than yet power material hotel. Ask college skin too be. Animal help thousand six those.\nLose note strong.",
+        "bio": "Without when perform newspaper raise real. Without enjoy his rise they remain. College law write."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
