@@ -1,0 +1,25 @@
+{
+    "name": "Dale Taylor",
+    "age": 35,
+    "address": {
+        "street": "Jacqueline Overpass",
+        "city": "West Kelly",
+        "state": "Hawaii",
+        "zip": "73814"
+    },
+    "contact": {
+        "phone": "(210)686-0983x416",
+        "servicePhone": "800168129"
+    },
+    "birthday": "1990-27-05",
+    "ip": "207.107.144.69",
+    "foo": "bar",
+    "profile": {
+        "about": "So forget ten half. Everything tree grow nation. Value she staff wear forward. Vote create even sort lose wear.\nShoulder purpose plan interest section million for upon. Child order body.",
+        "bio": "Capital report force pick analysis. Explain add culture upon. Once month bad.\nConcern site feel could.\nLast politics popular face crime. Leader finish your read about business pull."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
